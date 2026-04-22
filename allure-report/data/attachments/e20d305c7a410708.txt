@@ -1,0 +1,14 @@
+Card 1 title: Introduction to HTML, CSS, & JavaScript
+Card 1 rating: undefined
+Card 1 level/duration: undefined
+-----
+Card 2 title: Meta Full Stack Developer: Front-End & Back-End from Scratch
+Card 2 rating: undefined
+Card 2 level/duration: undefined
+-----
+==========================================
+✅ Total Courses in English Language : 10,237
+✅ Total Courses at Beginner Level   : 5,141
+==========================================
+✅ Navigated to Enterprise: https://www.coursera.org/business?utm_campaign=website&utm_content=corp-to-home-footer-for-enterprise&utm_medium=coursera&utm_source=enterprise
+✅ Navigated to Campus: https://www.coursera.org/campus?utm_campaign=website&utm_content=corp-to-home-footer-for-campus&utm_medium=coursera&utm_source=enterprise
